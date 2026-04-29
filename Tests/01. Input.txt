@@ -1,0 +1,7 @@
+sendmessage pesho ivan hiiiii
+sendmessage ivan pesho hiiiii
+receivemessage ivan zdrasti
+getuserchat ivan pesho
+getuserchat pesho ivan
+blockuser pesho
+sendmessage pesho ivan hiiiii

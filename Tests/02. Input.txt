@@ -1,0 +1,10 @@
+sendmessage pesho ivan hiiiii
+sendmessage ivan pesho hiiiii
+receivemessage ivan zdrasti
+getuserchat ivan pesho
+sendmessage ivan pesho hiiiii pi4
+getuserchat ivan pesho
+createchatroom fun
+adduserinroom fun pesho
+sendroommessage fun pesho Hi all!
+leftuserchatroom fun pesho

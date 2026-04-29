@@ -1,0 +1,477 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="ChatSystem.Infrastructure.Core.Commands.AddUserInRoomCommand" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="33" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAEAAAAAAAAQAAAAAAAAAAAAAAAAAAAABAAAAAAA=</HashCode>
+      <FileName>Core\Commands\AddUserInRoomCommand.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.Commands.BlockUserCommand" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="38.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAEAAAAAAAAQAAAAAAQAAAAAAAAAAAAgBAAAAAAA=</HashCode>
+      <FileName>Core\Commands\BlockUserCommand.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.Commands.CreateChatRoomCommand" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="36.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAEAAAAAAAAQAAAAAAAAAAAAAEAAAAAABAAAAAAA=</HashCode>
+      <FileName>Core\Commands\CreateChatRoomCommand.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.Commands.GetUserChat" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="41.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAEAAAAAAAAQBAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Commands\GetUserChat.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.Commands.LeftUserChatRoomCommand" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="33" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAEAAAAAAAAQAAAAAAAAAAAAAAAAAAAABAAAAAAA=</HashCode>
+      <FileName>Core\Commands\LeftUserChatRoomCommand.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.Commands.RegisterUserCommand" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="40" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAEAAAAAAAAQAAAAAAQAAAAAAAAAAAAABAAAAAAA=</HashCode>
+      <FileName>Core\Commands\RegisterUserCommand.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.Commands.SendMessageCommand" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="33" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAEAAAAAAAAQAAAAAAQAAAAQAAAAAAAgBAAAAAAA=</HashCode>
+      <FileName>Core\Commands\SendMessageCommand.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.Commands.SendRoomMessageCommand" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="36.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQgAEAAAAAAAAQAAAAAAAAAQAAAAAAAAAABAAAAAAA=</HashCode>
+      <FileName>Core\Commands\SendRoomMessageCommand.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.Common.AnotherLineGenerator" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="34.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAgAAAAAAAAAAIAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Common\AnotherLineGenerator.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.Common.LineGenerator" Collapsed="true">
+    <Position X="34.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAABABAAAAAAAABAAAAAAAAAAAAQAAAAAAAAAA=</HashCode>
+      <FileName>Core\Common\LineGenerator.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.Constants.BlockLimits" Collapsed="true">
+    <Position X="36.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAA=</HashCode>
+      <FileName>Core\Constants\BlockLimits.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.Factories.StringBuilderFactory" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="40" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Factories\StringBuilderFactory.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.Models.ReceiveMessageModel" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="38.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EgAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAIAAAAAA=</HashCode>
+      <FileName>Core\Models\ReceiveMessageModel.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.Models.Room" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="41.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAABAAAAAAAAQAAAAAAAAAACAAAAAAAAA=</HashCode>
+      <FileName>Core\Models\Room.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.Models.SendMessageModel" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="34.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAIAAAAAA=</HashCode>
+      <FileName>Core\Models\SendMessageModel.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.Models.User" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="34.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAQAAAAACAAAAAAAAAAAAAQAAAAA=</HashCode>
+      <FileName>Core\Models\User.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.Models.UserMessagesModel" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="36.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAIAAAAAA=</HashCode>
+      <FileName>Core\Models\UserMessagesModel.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.Providers.Abstractions.TextFormatProvider" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="41.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Providers\Abstractions\TextFormatProvider.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.Providers.CommandParserProvider" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="41.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAAAAAAAAAEAAAABAAAAAAABAAAA=</HashCode>
+      <FileName>Core\Providers\CommandParserProvider.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.Providers.ConsoleReaderProvider" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="33" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Providers\ConsoleReaderProvider.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.Providers.ConsoleWriterProvider" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="34.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAgAAAEAAAA=</HashCode>
+      <FileName>Core\Providers\ConsoleWriterProvider.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.Providers.DatetimeProvider" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="38.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Providers\DatetimeProvider.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.Providers.LoggerProvider" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="36.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AACAAAAAAAAAAEAAAAAAAAAAAAgAAAAAAAAAAAAAIAA=</HashCode>
+      <FileName>Core\Providers\LoggerProvider.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.Providers.TextMessageFormatter" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="33" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AACAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Providers\TextMessageFormatter.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.ChatServer" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="40" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQQEACABAAAACAAAACABgAACACgAAAAkFAABAAUAEAA=</HashCode>
+      <FileName>Core\ChatServer.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.Engine" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="40" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAACAAAAAAAAAAAAAAAABACAAAAAMAA=</HashCode>
+      <FileName>Core\Engine.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ChatSystem.Infrastructure.Core.ServerStateEnvironment" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="38.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQCAAAAAAAA=</HashCode>
+      <FileName>Core\ServerState.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Interface Name="ChatSystem.Infrastructure.Core.Commands.Contracts.ICommand" Collapsed="true">
+    <Position X="33" Y="5.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Commands\Contracts\ICommand.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Common.ILineGenerator" Collapsed="true">
+    <Position X="33" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Common\ILineGenerator.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Contracts.IAddUser" Collapsed="true">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Contracts\IAddUser.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Contracts.IAddUserInRoom" Collapsed="true">
+    <Position X="23.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Contracts\IAddUserInRoom.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Contracts.IBlockUser" Collapsed="true">
+    <Position X="30.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Contracts\IBlockUser.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Contracts.IChatRoomExists" Collapsed="true">
+    <Position X="5.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Contracts\IChatRoomExists.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Contracts.IChatServer" Collapsed="true">
+    <Position X="0.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Contracts\IChatServer.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Contracts.ICheckBlockedUser" Collapsed="true">
+    <Position X="10.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAA=</HashCode>
+      <FileName>Core\Contracts\ICheckBlockedUser.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Contracts.ICheckRoomParticipant" Collapsed="true">
+    <Position X="12.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA=</HashCode>
+      <FileName>Core\Contracts\ICheckRoomParticipant.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Contracts.ICheckUser" Collapsed="true">
+    <Position X="14.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Contracts\ICheckUser.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Contracts.ICreateChatRoom" Collapsed="true">
+    <Position X="19.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAA=</HashCode>
+      <FileName>Core\Contracts\ICreateChatRoom.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Contracts.IEngine" Collapsed="true">
+    <Position X="41.75" Y="5.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Contracts\IEngine.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Contracts.IGetUser" Collapsed="true">
+    <Position X="28.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAA=</HashCode>
+      <FileName>Core\Contracts\IGetUser.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Contracts.IGetUserChat" Collapsed="true">
+    <Position X="3.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Contracts\IGetUserChat.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Contracts.ILeftChatRoom" Collapsed="true">
+    <Position X="8" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Contracts\ILeftChatRoom.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Contracts.IParser" Collapsed="true">
+    <Position X="36.5" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAA=</HashCode>
+      <FileName>Core\Contracts\IParser.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Contracts.IReader" Collapsed="true">
+    <Position X="38.25" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Contracts\IReader.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Contracts.IReceiveMessage" Collapsed="true">
+    <Position X="17" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Contracts\IReceiveMessage.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Contracts.ISendMessage" Collapsed="true">
+    <Position X="21.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Contracts\ISendMessage.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Contracts.ISendRoomMessage" Collapsed="true">
+    <Position X="26" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Contracts\ISendRoomMessage.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Contracts.IServerState" Collapsed="true">
+    <Position X="34.75" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQCAAAAAAAA=</HashCode>
+      <FileName>Core\Contracts\IServerState.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Contracts.IWriter" Collapsed="true">
+    <Position X="33" Y="8" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAEAAAA=</HashCode>
+      <FileName>Core\Contracts\IWriter.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Factories.ICommandFactory" Collapsed="true">
+    <Position X="34.75" Y="5.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAA=</HashCode>
+      <FileName>Core\Factories\ICommandFactory.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Factories.ICreateRoomFactory" Collapsed="true">
+    <Position X="36.5" Y="5.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAA=</HashCode>
+      <FileName>Core\Factories\ICreateRoomFactory.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Factories.ICreateUserFactory" Collapsed="true">
+    <Position X="38.25" Y="5.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Factories\ICreateUserFactory.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Factories.ISendMessageFactory" Collapsed="true">
+    <Position X="33" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Factories\ISendMessageFactory.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Models.Contracts.IMessageModel" Collapsed="true">
+    <Position X="4.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAIAAAAAA=</HashCode>
+      <FileName>Core\Models\Contracts\IMessageModel.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Models.Contracts.IReceiveMessageModel" Collapsed="true">
+    <Position X="5.75" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Models\Contracts\IReceiveMessageModel.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Models.Contracts.IRoom" Collapsed="true">
+    <Position X="40" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAABAAAAAAAAQAAAAAAAAAACAAAAAAAAA=</HashCode>
+      <FileName>Core\Models\Contracts\IRoom.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Models.Contracts.IRoomMessage" Collapsed="true">
+    <Position X="41.75" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Models\Contracts\IRoomMessage.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Models.Contracts.ISendMessageModel" Collapsed="true">
+    <Position X="3.5" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Models\Contracts\ISendMessageModel.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Models.Contracts.IUser" Collapsed="true">
+    <Position X="41.75" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAQAAAAACAAAAAAAAAAAAAQAAAAA=</HashCode>
+      <FileName>Core\Models\Contracts\IUser.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Providers.Contracts.IDatetimeProvider" Collapsed="true">
+    <Position X="40" Y="5.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Providers\Contracts\IDatetimeProvider.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Providers.Contracts.IStringBuilderProvider" Collapsed="true">
+    <Position X="36.5" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Providers\Contracts\IStringBuilderProvider.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Providers.Contracts.ITextFormatProvider" Collapsed="true">
+    <Position X="38.25" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Providers\Contracts\ITextFormatProvider.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Providers.Contracts.ITextMessageProvider" Collapsed="true">
+    <Position X="40" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAA=</HashCode>
+      <FileName>Core\Providers\Contracts\ITextMessageProvider.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="ChatSystem.Infrastructure.Core.Providers.ILoggerProvider" Collapsed="true">
+    <Position X="34.75" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAIAA=</HashCode>
+      <FileName>Core\Providers\Contracts\ILoggerProvider.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

@@ -1,0 +1,8 @@
+Message sent to pesho at: 9.5.2023 г. 16:54:54 
+Message sent to ivan at: 10.5.2023 г. 17:31:58
+Received from ivan msg: zdrasti
+Date: 10.5.2023 г. 17:35:24 Msg: zdrasti
+Date: 10.5.2023 г. 17:35:22 Msg: hiiiii
+Date: 10.5.2023 г. 17:35:30 Msg: hiiiii
+Block user pesho from 9.5.2023 г. 17:10:26 to 10.5.2023 г. 17:10:26
+Cannot send a message to blocked user pesho
